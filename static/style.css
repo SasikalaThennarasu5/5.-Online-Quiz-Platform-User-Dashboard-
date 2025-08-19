@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    background: #333;
+    padding: 10px;
+}
+.navbar a {
+    color: white;
+    margin-right: 15px;
+    text-decoration: none;
+}
+.navbar a:hover {
+    text-decoration: underline;
+}
+.container {
+    width: 80%;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+}
+.flash {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+.flash.success { background: #c8e6c9; }
+.flash.danger { background: #ffcdd2; }
+.flash.info { background: #bbdefb; }
